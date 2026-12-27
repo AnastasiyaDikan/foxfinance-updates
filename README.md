@@ -1,2 +1,11 @@
-# foxfinance-updates
-Public signed APK releases for FoxFinance. Financial records and signing keys are never published here.
+# FoxFinance — обновления Android-приложения
+
+[Последняя версия APK](https://github.com/AnastasiyaDikan/foxfinance-updates/releases/latest) · [Сведения для кнопки обновления](https://github.com/AnastasiyaDikan/foxfinance-updates/releases/latest/download/update.json)
+
+Приложение хранит финансовый дневник локально и работает офлайн. Этот публичный репозиторий содержит только готовые подписанные APK и сведения о версиях. Личные JSON, отчёты, чеки, пароли и ключ подписи здесь не размещаются.
+
+Устанавливайте новый APK поверх предыдущего, сохраняя приложение и его данные. Перед обновлением рекомендуется зашифрованная резервная копия. В приложении откройте «Ещё → Настройки → Обновления → Проверить обновления». Android попросит подтвердить установку.
+
+При выпуске следующей версии нужно увеличить versionCode, подписать APK прежним ключом и опубликовать новый release с файлами APK и update.json. Приложение проверяет размер, SHA-256, пакет, версию и совпадение сертификата подписи.
+
+Автоматические архивы «Source code» на странице Releases содержат файлы этого хранилища обновлений. Архив проекта Android Studio предоставляется отдельно.
